@@ -1,135 +1,199 @@
 #EXTM3U
-#EXTINF:0,Saudi Quran
+
+#EXTINF:-1 tvg-name="Saudi Quran" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/09/Saudi-Al-Quran.png" group-title="PK | ISLAMIC",Saudi Quran
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/1.ts
-#EXTINF:0,Saudi Al Sunnah Al Naavi
+
+#EXTINF:-1 tvg-name="Saudi Al Sunnah Al Naavi" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/09/Saudi-Channel.png" group-title="PK | ISLAMIC",Saudi Al Sunnah Al Naavi
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/2.ts
-#EXTINF:0,Quran Tv
+
+#EXTINF:-1 tvg-name="Quran Tv" tvg-logo="https://play-lh.googleusercontent.com/uxvSu0IoIQMdhYzVOd1aNj_Vr_Ovvx6eoEDyycYqFUBTW5yvU8wDabdyKNxe2NnfYw" group-title="PK | ISLAMIC",Quran Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/33756.ts
-#EXTINF:0,Paigham TV
+
+#EXTINF:-1 tvg-name="Paigham TV" tvg-logo="https://paigham.tv/images/Logo_gold.png" group-title="PK | ISLAMIC",Paigham TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/3017.ts
-#EXTINF:0,Al Ehsan
+
+#EXTINF:-1 tvg-name="Al Ehsan" tvg-logo="https://alehsaan.com/wp-content/uploads/2024/02/CMYK-Logov2-296x300.png" group-title="PK | ISLAMIC",Al Ehsan
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/225460.ts
-#EXTINF:0,Ary Qtv
+
+#EXTINF:-1 tvg-name="Ary Qtv" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/09/ARY-QTV.png" group-title="PK | ISLAMIC",Ary Qtv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/7.ts
-#EXTINF:0,Madani TV
+
+#EXTINF:-1 tvg-name="Madani TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_s1QIH4x4Ru0DufX_CNlWhPvPU3o91ZcA9w&s" group-title="PK | ISLAMIC",Madani TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/3.ts
-#EXTINF:0,Ary News
+
+#EXTINF:-1 tvg-name="QURAN MAJEED 24/7" tvg-logo="https://logodix.com/logo/1792199.png" group-title="PK | ISLAMIC",QURAN MAJEED 24/7
+http://rolextv.one/live/SyedSobanHaidar/03215838388/144707.m3u8
+
+#EXTINF:-1 tvg-name="NAATS 24/7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpKvHNZPVgxmG5YArVyFJH1Z-yxiZE5V7tRg&s" group-title="PK | ISLAMIC",NAATS 24/7
+http://rolextv.one/live/SyedSobanHaidar/03215838388/59974.m3u8
+
+#EXTINF:-1 tvg-name="Peace TV English HD" tvg-logo="http://b1gchlogos.xyz/wp-content/uploads/2023/09/Peace-TV.png" group-title="PK | ISLAMIC",Peace TV English HD
+http://rolextv.one/live/SyedSobanHaidar/03215838388/9.m3u8
+
+#EXTINF:-1 tvg-name="Paigham Pashto TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnfTLgNNPfcguOU9HFtY_f79smb4PPoYGmhQ&s" group-title="PK | ISLAMIC",Paigham Pashto TV
+http://rolextv.one/live/SyedSobanHaidar/03215838388/225461.m3u8
+
+#EXTINF:-1 tvg-name="Ary News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Arynews.jpg" group-title="PK | NEWS",Ary News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/51.ts
-#EXTINF:0,Geo News
+
+#EXTINF:-1 tvg-name="Geo News" tvg-logo="https://a0.pikist.com/pngimg/1208/450/geos-geo-tez-urdu-geo-super-ary-news-geo-news-geo-tv-lyngsat-breaking-news-geo.png" group-title="PK | NEWS",Geo News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/55.ts
-#EXTINF:0,Geo Tez
+
+#EXTINF:-1 tvg-name="Geo Tez" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5nTiccn5jWE8ZC50M3T6L8gj-G988BVpTYw&s" group-title="PK | NEWS",Geo Tez
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/56.ts
-#EXTINF:0,Express News
+
+#EXTINF:-1 tvg-name="Express News" tvg-logo="https://images.seeklogo.com/logo-png/39/1/express-news-logo-png_seeklogo-390653.png" group-title="PK | NEWS",Express News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/54.ts
-#EXTINF:0,GTV News
+
+#EXTINF:-1 tvg-name="GTV News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhxLmXR0zv9QoQR9DXDDvU6NVG0Genx31DUw&s" group-title="PK | NEWS",GTV News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/58.ts
-#EXTINF:0,GNN News
+
+#EXTINF:-1 tvg-name="GNN News" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/57/GNN_2018.png" group-title="PK | NEWS",GNN News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/57.ts
-#EXTINF:0,AJJ News
+
+#EXTINF:-1 tvg-name="AJJ News" tvg-logo="https://www.lyngsat.com/logo/tv/aa/aaj_tv_news.png" group-title="PK | NEWS",AJJ News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/48.ts
-#EXTINF:0,HUM News
+
+
+#EXTINF:-1 tvg-name="HUM News" tvg-logo="https://www.mtctutorials.com/wp-content/uploads/2022/01/Hum-news-logo-png-template-mtc-tutorials.png" group-title="PK | NEWS",HUM News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/59.ts
-#EXTINF:0,ABN News
+
+#EXTINF:-1 tvg-name="ABN News" tvg-logo="https://www.mjunoon.tv/uploads/categories/logo-ABN.png" group-title="PK | NEWS",ABN News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/50.ts
-#EXTINF:0,365 News
+
+#EXTINF:-1 tvg-name="365 News" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/new_thumbs/1743087161Untitleddesign.jpg" group-title="PK | NEWS",365 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/62185.ts
-#EXTINF:0,AIK News
+
+#EXTINF:-1 tvg-name="AIK News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREwDY5jx25F6_BQpxbgqPG7HDeFoYb_ONAgg&s" group-title="PK | NEWS",AIK News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/211.ts
-#EXTINF:0,ABBTAKK News
+
+#EXTINF:-1 tvg-name="ABBTAKK News" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/e8058e57163221.Y3JvcCw1NDYsNDI4LDQ1NywyMDU.jpg" group-title="PK | NEWS",ABBTAKK News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/49.ts
-#EXTINF:0,BOL News
+
+#EXTINF:-1 tvg-name="BOL News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/BOL_Network.png" group-title="PK | NEWS",BOL News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/52.ts
-#EXTINF:0,DUNYA News
+
+#EXTINF:-1 tvg-name="DUNYA News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/10/Dunya_News.jpg" group-title="PK | NEWS",DUNYA News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/53.ts
-#EXTINF:0,NEO News
+
+#EXTINF:-1 tvg-name="NEO News" tvg-logo="https://d34080pnh6e62j.cloudfront.net/adminpanel/assets/uploads/NewChannelThumbnailPath/b8f1b-neo-news.jpg" group-title="PK | NEWS",NEO News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/62.ts
-#EXTINF:0,PUBLIC News
+
+#EXTINF:-1 tvg-name="PUBLIC News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqd3BZ-cx3DuRBheTFsIkY5Q8IqfFtovshaA&s" group-title="PK | NEWS",PUBLIC News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/80.ts
-#EXTINF:0,7 NEWS
+
+#EXTINF:-1 tvg-name="7 News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQGMzNHRsqdNWhMfFeC2zwJwvMObOS-lFJA&s" group-title="PK | NEWS",7 NEWS
 http://rolextv.one/live/SyedSobanHaidar/03215838388/367625.m3u8
-#EXTINF:0,92 News
+
+#EXTINF:-1 tvg-name="92 News" group-title="PK | NEWS",92 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/70.ts
-#EXTINF:0,SNN NEWS 
+
+#EXTINF:-1 tvg-name="SNN News" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpTbP2onzOhqHXK1hU1D_3bnzBVKoCemywig&s" group-title="PK | NEWS",SNN NEWS
 http://rolextv.one/live/SyedSobanHaidar/03215838388/367622.m3u8
-#EXTINF:0,24 News
+
+#EXTINF:-1 tvg-name="24 News" group-title="PK | NEWS",24 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/69.ts
-#EXTINF:0,METRO 1 News
+
+#EXTINF:-1 tvg-name="Metro 1 News" group-title="PK | NEWS",METRO 1 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/61.ts
-#EXTINF:0,News ONE
+
+#EXTINF:-1 tvg-name="News One" group-title="PK | NEWS",News ONE
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/63.ts
-#EXTINF:0,DAWN News
+
+#EXTINF:-1 tvg-name="Dawn News" group-title="PK | NEWS",DAWN News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/76.ts
-#EXTINF:0,Digital Pakistan Dispatch
+
+#EXTINF:-1 tvg-name="Digital Pakistan Dispatch" group-title="PK | NEWS",Digital Pakistan Dispatch
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/Digital-pak-abr/playlist.m3u8
-#EXTINF:0,SUNO News
+
+#EXTINF:-1 tvg-name="Suno News" group-title="PK | NEWS",SUNO News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/79.ts
-#EXTINF:0,BBC News
+
+#EXTINF:-1 tvg-name="BBC News" group-title="PK | NEWS",BBC News
 http://rolextv.one/live/SyedSobanHaidar/03215838388/73.m3u8
-#EXTINF:0,TRT World 
+
+#EXTINF:-1 tvg-name="TRT World" group-title="PK | NEWS",TRT World
 http://rolextv.one/live/SyedSobanHaidar/03215838388/25886.m3u8
-#EXTINF:0,ROZE News
+
+#EXTINF:-1 tvg-name="Roze News" group-title="PK | NEWS",ROZE News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/212.ts
-#EXTINF:0,CAPITAL News
+
+#EXTINF:-1 tvg-name="Capital News" group-title="PK | NEWS",CAPITAL News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/95.ts
-#EXTINF:0,Sun News
+
+#EXTINF:-1 tvg-name="Sun News" group-title="PK | NEWS",Sun News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/272964.ts
-#EXTINF:0,TV 2 day News
+
+#EXTINF:-1 tvg-name="TV 2 Day News" group-title="PK | NEWS",TV 2 day News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/68.ts
-#EXTINF:0,Channel 5 News
+
+#EXTINF:-1 tvg-name="Channel 5 News" group-title="PK | NEWS",Channel 5 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/36935.ts
-#EXTINF:0,SAMAA News
+
+#EXTINF:-1 tvg-name="Samaa News" tvg-logo="https://www.lyngsat.com/logo/tv/ss/samaa-tv-pk.svg" group-title="PK | NEWS",SAMAA News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/141372.ts
-#EXTINF:0,Chaupaal News
+
+#EXTINF:-1 tvg-name="Chaupaal News" group-title="PK | NEWS",Chaupaal News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/292068.ts
-#EXTINF:0,LAHORE Rang News
+
+#EXTINF:-1 tvg-name="Lahore Rang News" group-title="PK | NEWS",LAHORE Rang News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/7079.ts
-#EXTINF:0,SUCH News
+
+#EXTINF:-1 tvg-name="Such News" group-title="PK | NEWS",SUCH News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/67.ts
-#EXTINF:0,LAHORE News
+
+#EXTINF:-1 tvg-name="Lahore News" group-title="PK | NEWS",LAHORE News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/76.ts
-#EXTINF:0,PTV News
+
+#EXTINF:-1 tvg-name="PTV News" group-title="PK | NEWS",PTV News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/64.ts
-#EXTINF:0,CITY 41 News
+
+#EXTINF:-1 tvg-name="City 41 News" group-title="PK | NEWS",CITY 41 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/214.ts
-#EXTINF:0,CITY 42 News
+
+#EXTINF:-1 tvg-name="City 42 News" group-title="PK | NEWS",CITY 42 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/71.ts
-#EXTINF:0,CITY 21 News
+
+#EXTINF:-1 tvg-name="City 21 News" group-title="PK | NEWS",CITY 21 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/215.ts
-#EXTINF:0,ROHI TV
+
+#EXTINF:-1 tvg-name="Rohi TV" group-title="PK | NEWS",ROHI TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/75.ts
-#EXTINF:0,SEE TV
+
+#EXTINF:-1 tvg-name="SEE TV" group-title="PK | NEWS",SEE TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27074.ts
-#EXTINF:0,STAR News
+
+#EXTINF:-1 tvg-name="Star News" group-title="PK | NEWS",STAR News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/19293.ts
-#EXTINF:0,FILMAX
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27078.ts
-#EXTINF:0,A1 Tv
-http://rolextv.one/live/SyedSobanHaidar/03215838388/36870.m3u8
-#EXTINF:0,Falak Tv
-https://falak.rst.ae/index.m3u8
-#EXTINF:0,INPLUS
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/146923.ts
-#EXTINF:0,RAAVI TV
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27083.ts
-#EXTINF:0,PTV SPORTS
+
+#EXTINF:-1 tvg-name="PTV SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/PTV_Sports.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="PK & IND | SPORTS",PTV SPORTS
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/47588.ts
-#EXTINF:0,TEN SPORTS
+
+#EXTINF:-1 tvg-name="TEN SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/12/Ten_Sports_Logo.png" group-title="PK & IND | SPORTS",TEN SPORTS
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/48599.ts
-#EXTINF:0,A SPORTS
+
+#EXTINF:-1 tvg-name="A SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0c/A_Sports_Logo.png" group-title="PK & IND | SPORTS",A SPORTS
 http://rolextv.one/live/SyedSobanHaidar/03215838388/48602.m3u8
-#EXTINF:0,GEO SUPER
+
+#EXTINF:-1 tvg-name="GEO SUPER" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5f/Geo_Super_logo.png" group-title="PK & IND | SPORTS",GEO SUPER
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/49709.ts
-#EXTINF:0,Eurosport
+
+#EXTINF:-1 tvg-name="Eurosport" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2015/11/14120517/Eurosport-logo-symbol.png" group-title="PK & IND | SPORTS",Eurosport
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/Eurosport-abr/playlist.m3u8
-#EXTINF:0,SuperSports Cricket
+
+#EXTINF:-1 tvg-name="SuperSports Cricket" tvg-logo="https://i.imgur.com/0c5Ox0o.png" group-title="PK & IND | SPORTS",SuperSports Cricket
 http://rolextv.one/live/SyedSobanHaidar/03215838388/27267.m3u8
-#EXTINF:0,Eurosports IND
+
+#EXTINF:-1 tvg-name="Eurosports IND" tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2015/11/14120517/Eurosport-logo-symbol.png" group-title="PK & IND | SPORTS",Eurosports IND
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/60379.m3u8
-#EXTINF:0,Star Sports 2 IND
+
+#EXTINF:-1 tvg-name="Star Sports 2 IND" tvg-logo="https://www.lyngsat.com/logo/tv/ss/star-sports-2-hk-in.png" group-title="PK & IND | SPORTS",Star Sports 2 IND
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27249.ts
-#EXTINF:0,SuperSports Premier League
+
+#EXTINF:-1 tvg-name="SuperSports Premier League" tvg-logo="https://epg.pw/media/images/epg/2025/04/06/20250406040233943557_30.png" group-title="PK & IND | SPORTS",SuperSports Premier League
 http://rolextv.one/live/SyedSobanHaidar/03215838388/28127.m3u8
-#EXTINF:0,FAST SPORTS
+
+#EXTINF:-1 tvg-name="FAST SPORTS" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Fast-Sports.png" group-title="PK & IND | SPORTS",FAST SPORTS
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/197426.ts
 #EXTINF:0,DISCOVER PAKISTAN
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/268568.ts
@@ -141,20 +205,6 @@ http://rolextv.one:80/live/SyedSobanHaidar/03215838388/96633.ts
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/103401.ts
 #EXTINF:0,ANIMAL PLANET IND
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/96441.ts
-#EXTINF:0,LTN Family
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27064.ts
-#EXTINF:0,Cartoon Network
-https://s3.ideationtec.live/Cartoon_Network/Cartoon_Network.m3u8
-#EXTINF:0,Kids Zone
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/84.ts
-#EXTINF:0,Minimax
-http://rolextv.one/live/SyedSobanHaidar/03215838388/3015.m3u8
-#EXTINF:0,PLanet Fun
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/85.ts
-#EXTINF:0,HOORA Tv
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/87.m3u8
-#EXTINF:0,Baby Tv
-http://rolextv.one:80/live/SyedSobanHaidar/03215838388/144607.ts
 #EXTINF:0,Cartoon Network IND
 http://rolextv.one/live/SyedSobanHaidar/03215838388/62172.m3u8
 #EXTINF:0,IND Nick Jr
@@ -179,87 +229,182 @@ http://rolextv.one/live/SyedSobanHaidar/03215838388/148602.m3u8
 http://rolextv.one/live/SyedSobanHaidar/03215838388/129455.m3u8
 #EXTINF:0,IND HUNGAMA TV
 http://rolextv.one/live/SyedSobanHaidar/03215838388/62169.m3u8
-#EXTINF:0,Ary Digital
+#EXTINF:-1 tvg-name="Ary Digital" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8GljSfWHiwhPKYBXIsBtZZ2XSlv222lA4AA&s" group-title="PK | ENTERTAINMENT",Ary Digital
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/26982.ts
-#EXTINF:0,GEO Entertainment
+
+#EXTINF:-1 tvg-name="GEO Entertainment" tvg-logo="http://ryzen.one/logos2/geo_entertainment.jpg" group-title="PK | ENTERTAINMENT",GEO Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/26985.ts
-#EXTINF:0,GEO Kahani
+
+#EXTINF:-1 tvg-name="GEO Kahani" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2lQn8j8i9O9SgokMsZFadDUe2PsJYaJFHcg&s" group-title="PK | ENTERTAINMENT",GEO Kahani
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27059.ts
-#EXTINF:0,Hum TV
+
+#EXTINF:-1 tvg-name="Hum TV" group-title="PK | ENTERTAINMENT",Hum TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/26988.ts
-#EXTINF:0,Green Entertainment
+
+#EXTINF:-1 tvg-name="LTN Family" tvg-logo="https://yt3.googleusercontent.com/OJ_akXrXLvXNFQoj9Pmv4utVVTepdH3JLOuF9VAbraeimqOhZDeQs7ATlu64m1ZKf_rlv1dnZA=s900-c-k-c0x00ffffff-no-rj" group-title="PK | ENTERTAINMENT",LTN Family
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27064.ts
+
+#EXTINF:-1 tvg-name="Green Entertainment" group-title="PK | ENTERTAINMENT",Green Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27042.ts
-#EXTINF:0,SAB Entertainment
+
+#EXTINF:-1 tvg-name="SAB Entertainment" group-title="PK | ENTERTAINMENT",SAB Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27048.ts
-#EXTINF:0,ANN TV
+
+#EXTINF:-1 tvg-name="ANN TV" group-title="PK | ENTERTAINMENT",ANN TV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27055.ts
-#EXTINF:0,Play Tv
+
+#EXTINF:-1 tvg-name="Play Tv" group-title="PK | ENTERTAINMENT",Play Tv
 https://cdn22lhr.tamashaweb.com:8087/jazzauth/play-abr/playlist.m3u8
-#EXTINF:0,MUN Tv
+
+#EXTINF:-1 tvg-name="MUN Tv" group-title="PK | ENTERTAINMENT",MUN Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27062.ts
-#EXTINF:0,Apna Tv
+
+#EXTINF:-1 tvg-name="Apna Tv" group-title="PK | ENTERTAINMENT",Apna Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/142524.ts
-#EXTINF:0,PTV Home
+
+#EXTINF:-1 tvg-name="PTV Home" group-title="PK | ENTERTAINMENT",PTV Home
 http://rolextv.one/live/SyedSobanHaidar/03215838388/36875.m3u8
-#EXTINF:0,BOL Entertainment
+
+#EXTINF:-1 tvg-name="BOL Entertainment" group-title="PK | ENTERTAINMENT",BOL Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27045.ts
-#EXTINF:0,Venus Entertainment
+
+#EXTINF:-1 tvg-name="Venus Entertainment" group-title="PK | ENTERTAINMENT",Venus Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27068.ts
-#EXTINF:0,SET Entertainment
+
+#EXTINF:-1 tvg-name="SET Entertainment" group-title="PK | ENTERTAINMENT",SET Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/147419.ts
-#EXTINF:0,ARY Zindagi
+
+#EXTINF:-1 tvg-name="ARY Zindagi" group-title="PK | ENTERTAINMENT",ARY Zindagi
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27067.ts
-#EXTINF:0,TV ONE
+
+#EXTINF:-1 tvg-name="TV ONE" group-title="PK | ENTERTAINMENT",TV ONE
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27066.ts
-#EXTINF:0,A Plus
+
+#EXTINF:-1 tvg-name="A Plus" group-title="PK | ENTERTAINMENT",A Plus
 https://cdn21lhr.tamashaweb.com:8087/jazzauth/Aplus-abr/playlist.m3u8
-#EXTINF:0,AJJ Entertainment
+
+#EXTINF:-1 tvg-name="AJJ Entertainment" group-title="PK | ENTERTAINMENT",AJJ Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/36871.ts
-#EXTINF:0,Express Entertainment
+
+#EXTINF:-1 tvg-name="Express Entertainment" group-title="PK | ENTERTAINMENT",Express Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/36872.ts
-#EXTINF:0,Hum Sitaray
+
+#EXTINF:-1 tvg-name="Hum Sitaray" group-title="PK | ENTERTAINMENT",Hum Sitaray
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/36873.ts
-#EXTINF:0,Aur Life
+
+#EXTINF:-1 tvg-name="Aur Life" group-title="PK | ENTERTAINMENT",Aur Life
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27052.ts
-#EXTINF:0,Hum Masala
+
+#EXTINF:-1 tvg-name="Hum Masala" group-title="PK | ENTERTAINMENT",Hum Masala
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/36874.ts
-#EXTINF:0,ATV
+
+#EXTINF:-1 tvg-name="ATV" group-title="PK | ENTERTAINMENT",ATV
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27065.ts
-#EXTINF:0,8XM Music
+
+#EXTINF:-1 tvg-name="FILMAX" tvg-logo="https://www.lyngsat.com/logo/tv/ff/filmax_pk.png" group-title="PK | MOVIES",FILMAX
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27078.ts
+
+#EXTINF:-1 tvg-name="A1 Tv" tvg-logo="https://www.lyngsat.com/logo/tv/aa/a1-tv-pk.png" group-title="PK | MOVIES",A1 Tv
+http://rolextv.one/live/SyedSobanHaidar/03215838388/36870.m3u8
+
+#EXTINF:-1 tvg-name="Falak Tv" tvg-logo="https://www.virgoiptv.com/uploads/logos/1770723421_WhatsApp%20Image%202026-02-10%20at%201.07.04%20AM.jpeg" group-title="PK | MOVIES",Falak Tv
+https://falak.rst.ae/index.m3u8
+
+#EXTINF:-1 tvg-name="INPLUS" tvg-logo="https://www.lyngsat.com/logo/tv/ii/inplus-pakistan-nl-pk.png" group-title="PK | MOVIES",INPLUS
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/146923.ts
+
+#EXTINF:-1 tvg-name="RAAVI TV" tvg-logo="https://www.lyngsat.com/logo/tv/rr/raavi_tv.png" group-title="PK | MOVIES",RAAVI TV
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27083.ts
+
+#EXTINF:-1 tvg-name="DISCOVER PAKISTAN" tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQH2plW4FoejYA/company-logo_200_200/company-logo_200_200/0/1669814581835/discoverpakistanhdtv_logo?e=2147483647&v=beta&t=K6eZes6Oeu5RczvxlGuXD5birbV00xLwMdybiu1chR4" group-title="PK & IND | DISCOVERY",DISCOVER PAKISTAN
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/268568.ts
+
+#EXTINF:-1 tvg-name="DISCOVERY IND" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSM3nOnr0gTjGWklam0157SKw-RX23CeSobg&s" group-title="PK & IND | DISCOVERY",DISCOVERY IND
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/111266.ts
+
+#EXTINF:-1 tvg-name="NATIONAL GEO GRAPHIC IND" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/national-geographic-logo-png-transparent.png" group-title="PK & IND | DISCOVERY",NATIONAL GEO GRAPHIC IND
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/96633.ts
+
+#EXTINF:-1 tvg-name="NAT GEO WILD IND" tvg-logo="https://images.seeklogo.com/logo-png/33/2/nat-geo-wild-logo-png_seeklogo-333045.png" group-title="PK & IND | DISCOVERY",NAT GEO WILD IND
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/103401.ts
+
+#EXTINF:-1 tvg-name="ANIMAL PLANET IND" tvg-logo="https://tplicensing.com/wp-content/uploads/2021/02/aplogo.jpg" group-title="PK & IND | DISCOVERY",ANIMAL PLANET IND
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/96441.ts
+
+#EXTINF:-1 tvg-name="Cartoon Network HD" tvg-logo="https://animaxxpk.github.io/AnozenX-Tv/cnlogo.jpg" group-title="PK | KIDS CARTOON",Cartoon Network HD
+https://tapmadlive.akamaized.net/tapmadold/cartoon.smil/chunklist_w1684291526_b748000_slEng.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network Lite" tvg-logo="https://logos-world.net/wp-content/uploads/2021/09/Cartoon-Network-Symbol.png" group-title="PK | KIDS CARTOON",Cartoon Network Lite
+https://s3.ideationtec.live/Cartoon_Network/Cartoon_Network.m3u8
+
+#EXTINF:-1 tvg-name="Kids Zone FHD" tvg-logo="https://animaxxpk.github.io/AnozenX-Tv/kidszone.png" group-title="PK | KIDS CARTOON",Kids Zone FHD
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/84.ts
+
+#EXTINF:-1 tvg-name="Minimax HD" tvg-logo="https://animaxxpk.github.io/AnozenX-Tv/minimax.jpg" group-title="PK | KIDS CARTOON",Minimax HD
+http://rolextv.one/live/SyedSobanHaidar/03215838388/3015.m3u8
+
+#EXTINF:-1 tvg-name="Planet Fun FHD" tvg-logo="https://www.lyngsat.com/logo/tv/pp/planet-fun-uk.png" group-title="PK | KIDS CARTOON",Planet Fun FHD
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/85.ts
+
+#EXTINF:-1 tvg-name="HOORA Tv HD" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hoora-tv-uk.png" group-title="PK | KIDS CARTOON",HOORA Tv HD
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/87.m3u8
+
+#EXTINF:-1 tvg-name="Baby Tv FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/4/45/BabyTV.png" group-title="PK | KIDS CARTOON",Baby Tv FHD
+http://rolextv.one:80/live/SyedSobanHaidar/03215838388/144607.ts
+
+#EXTINF:-1 tvg-name="8XM Music" group-title="PK | MUSIC",8XM Music
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/185.ts
-#EXTINF:0,Jalwa Music
+
+#EXTINF:-1 tvg-name="Jalwa Music" group-title="PK | MUSIC",Jalwa Music
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/186.ts
-#EXTINF:0,ARY Music
+
+#EXTINF:-1 tvg-name="ARY Music" group-title="PK | MUSIC",ARY Music
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/17.ts
-#EXTINF:0,Kashish Tv
+
+#EXTINF:-1 tvg-name="Kashish Tv" group-title="PK | MUSIC",Kashish Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27.ts
-#EXTINF:0,KTN Entertainment
+
+#EXTINF:-1 tvg-name="KTN Entertainment" group-title="PK | REGIONAL",KTN Entertainment
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27070.ts
-#EXTINF:0,KAY 2
+
+#EXTINF:-1 tvg-name="KAY 2" group-title="PK | REGIONAL",KAY 2
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27071.ts
-#EXTINF:0,KHYBER Tv
+
+#EXTINF:-1 tvg-name="KHYBER Tv" group-title="PK | REGIONAL",KHYBER Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27072.ts
-#EXTINF:0,Pashto One
+
+#EXTINF:-1 tvg-name="Pashto One" group-title="PK | REGIONAL",Pashto One
 http://rolextv.one/live/SyedSobanHaidar/03215838388/27073.m3u8
-#EXTINF:0,Filmazia
+
+#EXTINF:-1 tvg-name="Filmazia" group-title="PK | REGIONAL",Filmazia
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27080.ts
-#EXTINF:0,Filmazia Punjabi
+
+#EXTINF:-1 tvg-name="Filmazia Punjabi" group-title="PK | REGIONAL",Filmazia Punjabi
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27082.ts
-#EXTINF:0,Khyber News
+
+#EXTINF:-1 tvg-name="Khyber News" group-title="PK | REGIONAL",Khyber News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/60.ts
-#EXTINF:0,PTV World
+
+#EXTINF:-1 tvg-name="PTV World" group-title="PK | REGIONAL",PTV World
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/65.ts
-#EXTINF:0,PTV Bolan
+
+#EXTINF:-1 tvg-name="PTV Bolan" group-title="PK | REGIONAL",PTV Bolan
 https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVBolan-abr/live/194H/chunks.m3u8
-#EXTINF:0,Sindh News
+
+#EXTINF:-1 tvg-name="Sindh News" group-title="PK | REGIONAL",Sindh News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/213.ts
-#EXTINF:0,K21 News
+
+#EXTINF:-1 tvg-name="K21 News" group-title="PK | REGIONAL",K21 News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/72.ts
-#EXTINF:0,KTN News
+
+#EXTINF:-1 tvg-name="KTN News" group-title="PK | REGIONAL",KTN News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/103403.ts
-#EXTINF:0,Time News
+
+#EXTINF:-1 tvg-name="Time News" group-title="PK | REGIONAL",Time News
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/103402.ts
-#EXTINF:0,PTV National
+
+#EXTINF:-1 tvg-name="PTV National" group-title="PK | REGIONAL",PTV National
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/103402.ts
-#EXTINF:0,Sindh Tv
+
+#EXTINF:-1 tvg-name="Sindh Tv" group-title="PK | REGIONAL",Sindh Tv
 http://rolextv.one:80/live/SyedSobanHaidar/03215838388/27075.ts
